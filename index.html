@@ -52,6 +52,12 @@
   .grid .card h4{color:var(--white);font-size:18px;margin-bottom:10px}
   .grid .card p{font-size:15px;margin-bottom:16px}
   .badge{font-size:12px;font-weight:700;color:var(--navy);background:var(--sky);border-radius:999px;padding:3px 12px}
+.badge.live{background:var(--cyan)}
+.feature{display:grid;gap:18px}
+.feature ul{margin:0 0 4px 18px;font-size:15px}
+.feature li{margin-bottom:6px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px}
   .contact{text-align:center;padding:44px}
   .contact h4{color:var(--white);font-size:26px;margin-bottom:10px}
   .contact .btns{justify-content:center}
@@ -65,7 +71,7 @@
 
 <nav><div class="wrap">
   <span class="logo">MIRKO <span>STRAUSS</span></span>
-  <a href="#about">About</a><a href="#journey" class="hide">Journey</a><a href="#building" class="hide">Building</a><a href="#contact">Contact</a>
+  <a href="#about">About</a><a href="#projects">Projects</a><a href="#journey" class="hide">Journey</a><a href="#building" class="hide">Building</a><a href="#contact">Contact</a>
 </div></nav>
 
 <header class="wrap">
@@ -80,7 +86,7 @@
       </div>
       <div class="btns">
         <a class="btn primary" href="https://www.linkedin.com/in/mirko-strauss-dev" target="_blank" rel="noopener">Connect on LinkedIn</a>
-        <a class="btn" href="https://github.com/Mirko-Strauss" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://github.com/mirko-strauss" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
     <img src="profile.jpg" alt="Mirko Strauss">
@@ -114,6 +120,24 @@
   </div>
 </div></section>
 
+<section id="projects"><div class="wrap">
+  <div class="label">Projects</div>
+  <h3 class="title">What I have built</h3>
+  <div class="card feature">
+    <div><span class="badge live">live</span></div>
+    <h4>J.A.R.V.I.S. – AI voice assistant</h4>
+    <p>A personal assistant in the browser and on my phone: I speak or type, Jarvis answers out loud – with live data from real tools instead of guessing. The AI decides on its own which tool to call.</p>
+    <ul>
+      <li>Function calling with Google Gemini: calculator, stock, crypto and metal prices, exchange rates, weather, Wikipedia, web search</li>
+      <li>World news from 15 international sources, fact-check mode and an interactive world map</li>
+      <li>Login protection, no secrets in code, fallback models and budget control for API costs</li>
+      <li>Installable as a web app on Android and iPhone, deployed on Render</li>
+    </ul>
+    <div class="tags"><span>Python</span><span>Flask</span><span>Gemini API</span><span>Function calling</span><span>JavaScript</span><span>Leaflet</span><span>Render</span></div>
+    <div class="btns"><a class="btn primary" href="https://github.com/mirko-strauss/jarvis-voice-assistant" target="_blank" rel="noopener">View code on GitHub</a></div>
+  </div>
+</div></section>
+
 <section id="building"><div class="wrap">
   <div class="label">Building next</div>
   <h3 class="title">Retail tech ideas</h3>
@@ -131,7 +155,7 @@
     <p>Open to internships (Jul–Aug 2027) and junior software engineering roles – remote or hybrid.</p>
     <div class="btns">
       <a class="btn primary" href="https://www.linkedin.com/in/mirko-strauss-dev" target="_blank" rel="noopener">Message me on LinkedIn</a>
-      <a class="btn" href="https://github.com/Mirko-Strauss" target="_blank" rel="noopener">github.com/Mirko-Strauss</a>
+      <a class="btn" href="https://github.com/mirko-strauss" target="_blank" rel="noopener">github.com/mirko-strauss</a>
     </div>
   </div>
 </div></section>
