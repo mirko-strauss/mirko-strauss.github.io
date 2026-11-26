@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mirko Strauss – Software Engineer · Python &amp; AI</title>
+<meta name="description" content="Mirko Strauss – Software Engineer in training (Python & AI) with 15 years of retail experience. Building software for stores and supply chains.">
+<style>
+  :root{--navy:#0b1220;--blue:#0f2a44;--teal:#0e4d5c;--cyan:#22d3ee;--sky:#7dd3fc;--white:#ffffff;--text:#cbd5e1;--muted:#94a3b8;--line:rgba(255,255,255,.14);--glass:rgba(255,255,255,.05)}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth;background:#0b1220}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;color:var(--text);line-height:1.65;
+    min-height:100vh;background:linear-gradient(160deg,var(--navy) 0%,var(--blue) 40%,var(--teal) 100%)}
+  a{color:var(--sky);text-decoration:none}a:hover{color:var(--cyan)}
+  .rings{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .rings i{position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.07)}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  nav{position:sticky;top:0;z-index:10;background:rgba(11,18,32,.6);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;height:62px;gap:28px}
+  nav .logo{color:var(--white);font-weight:800;letter-spacing:2px;margin-right:auto;font-size:15px}
+  nav .logo span{color:var(--cyan)}
+  nav a{color:var(--text);font-size:14px}
+  header.wrap{padding:110px 28px 72px}
+  .hero{display:grid;grid-template-columns:1fr 240px;gap:48px;align-items:center}
+  .hero h1{color:var(--white);font-size:56px;line-height:1.05;letter-spacing:1px;font-weight:800}
+  .hero h2{color:var(--sky);font-weight:400;font-size:24px;margin-top:12px}
+  .accent{width:110px;height:3px;background:var(--cyan);margin:22px 0}
+  .hero p{font-size:18px;max-width:560px}
+  .hero img{width:240px;height:240px;border-radius:50%;object-fit:cover;border:3px solid rgba(34,211,238,.6);box-shadow:0 0 0 10px rgba(255,255,255,.04),0 25px 60px rgba(0,0,0,.4)}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .chip{font-size:14px;color:#e2e8f0;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 16px;background:var(--glass)}
+  .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .btn{border-radius:999px;padding:11px 22px;font-size:15px;font-weight:600;border:1px solid rgba(255,255,255,.3);color:var(--white)}
+  .btn.primary{background:var(--cyan);border-color:var(--cyan);color:var(--navy)}
+  .btn:hover{color:var(--white);border-color:var(--cyan)}.btn.primary:hover{color:var(--navy);filter:brightness(1.08)}
+  section{padding:64px 0}
+  .label{color:var(--cyan);font-size:13px;letter-spacing:3px;text-transform:uppercase;font-weight:700}
+  h3.title{color:var(--white);font-size:32px;margin:6px 0 28px}
+  .card{background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:28px;backdrop-filter:blur(6px)}
+  .about p{margin-bottom:14px;font-size:17px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+  .stat{text-align:center;padding:22px;border-radius:16px;border:1px solid var(--line);background:var(--glass)}
+  .stat b{display:block;color:var(--white);font-size:34px}
+  .stat span{color:var(--muted);font-size:14px}
+  .timeline{position:relative;margin-left:10px;border-left:2px solid rgba(255,255,255,.15)}
+  .item{position:relative;padding:0 0 30px 30px}
+  .item::before{content:"";position:absolute;left:-8px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 5px rgba(34,211,238,.15)}
+  .item .when{color:var(--sky);font-size:13px;font-weight:600;letter-spacing:1px}
+  .item h4{color:var(--white);font-size:18px;margin:2px 0 4px}
+  .item p{font-size:15px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+  .grid .card h4{color:var(--white);font-size:18px;margin-bottom:10px}
+  .grid .card p{font-size:15px;margin-bottom:16px}
+  .badge{font-size:12px;font-weight:700;color:var(--navy);background:var(--sky);border-radius:999px;padding:3px 12px}
+  .contact{text-align:center;padding:44px}
+  .contact h4{color:var(--white);font-size:26px;margin-bottom:10px}
+  .contact .btns{justify-content:center}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:36px 0;border-top:1px solid var(--line);position:relative;z-index:1}
+  @media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center}.hero img{margin:0 auto;order:-1;width:180px;height:180px}
+    .accent{margin:22px auto}.chips,.btns{justify-content:center}.hero h1{font-size:40px}.stats{grid-template-columns:1fr}nav a.hide{display:none}}
+</style>
+</head>
+<body>
+<div class="rings"><i style="width:620px;height:620px;left:-180px;top:-300px"></i><i style="width:900px;height:900px;left:-320px;top:-450px"></i><i style="width:360px;height:360px;right:8%;bottom:-120px"></i></div>
+
+<nav><div class="wrap">
+  <span class="logo">MIRKO <span>STRAUSS</span></span>
+  <a href="#about">About</a><a href="#journey" class="hide">Journey</a><a href="#building" class="hide">Building</a><a href="#contact">Contact</a>
+</div></nav>
+
+<header class="wrap">
+  <div class="hero">
+    <div>
+      <h1>MIRKO STRAUSS</h1>
+      <h2>Software Engineer · Python &amp; AI</h2>
+      <div class="accent"></div>
+      <p>15 years in retail → building software for stores &amp; supply chains. Open to remote and hybrid roles.</p>
+      <div class="chips">
+        <span class="chip">Python</span><span class="chip">SQL</span><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">C#/.NET</span><span class="chip">GenAI</span>
+      </div>
+      <div class="btns">
+        <a class="btn primary" href="https://www.linkedin.com/in/mirko-strauss-dev" target="_blank" rel="noopener">Connect on LinkedIn</a>
+        <a class="btn" href="https://github.com/Mirko-Strauss" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <img src="profile.jpg" alt="Mirko Strauss">
+  </div>
+</header>
+
+<section id="about"><div class="wrap">
+  <div class="label">About</div>
+  <h3 class="title">From the shop floor to software</h3>
+  <div class="card about">
+    <p>For 15 years I led the fruit &amp; vegetable department of a supermarket. Every day I decided how much to order – with spreadsheets, experience and gut feeling. Today I'm learning to build the software that makes these decisions smarter.</p>
+    <p>I taught myself Python with books and tutorials and built my first website. Now I'm completing a 12-month Software Engineering &amp; AI program at WBS Coding School (until September 2027).</p>
+    <p>Looking for an <strong style="color:var(--white)">internship (July–August 2027)</strong> and junior roles in retail tech, supply chain and startups.</p>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>15+</b><span>years in retail</span></div>
+    <div class="stat"><b>6</b><span>team members led</span></div>
+    <div class="stat"><b>2027</b><span>Software Engineering &amp; AI</span></div>
+  </div>
+</div></section>
+
+<section id="journey"><div class="wrap">
+  <div class="label">Journey</div>
+  <h3 class="title">Career path</h3>
+  <div class="timeline">
+    <div class="item"><div class="when">2026 – 2027</div><h4>Software Engineering &amp; AI – WBS Coding School</h4><p>Python, SQL, JavaScript/TypeScript, React, C#/.NET, backend &amp; API development, generative AI. Final project + internship.</p></div>
+    <div class="item"><div class="when">2024 – 2026</div><h4>Career transition into software development</h4><p>Self-taught Python, first website, passed the aptitude test for the WBS program.</p></div>
+    <div class="item"><div class="when">2009 – 2024</div><h4>Head of Fruit &amp; Vegetables Department – EDEKA</h4><p>Demand planning and ordering, reducing waste, sales analysis, supplier negotiations, leading a team of 6.</p></div>
+    <div class="item"><div class="when">2008 – 2009</div><h4>Deputy Store Manager (Trainee) – ALDI</h4><p>Ran a grocery store independently in the manager's absence: ordering, inventory, sales reporting.</p></div>
+    <div class="item"><div class="when">2000 – 2008</div><h4>Apprenticeships: Cabinetmaker · Retail Management Assistant (IHK)</h4><p>Precise craftsmanship first, then retail – both shaped how I plan and build.</p></div>
+  </div>
+</div></section>
+
+<section id="building"><div class="wrap">
+  <div class="label">Building next</div>
+  <h3 class="title">Retail tech ideas</h3>
+  <div class="grid">
+    <div class="card"><h4>Produce Demand Forecast</h4><p>Predicting fruit &amp; vegetable sales from weekday, weather and holidays – the decision I made by hand for 15 years.</p><span class="badge">planned</span></div>
+    <div class="card"><h4>Waste Tracker</h4><p>Web app to log and reduce food waste in stores: best-before tracking, write-off reports, simple dashboards.</p><span class="badge">planned</span></div>
+    <div class="card"><h4>AI Store Assistant</h4><p>A chatbot for store staff that answers questions on storage, ripeness and product knowledge.</p><span class="badge">planned</span></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="card contact">
+    <div class="label">Contact</div>
+    <h4>Let's talk</h4>
+    <p>Open to internships (Jul–Aug 2027) and junior software engineering roles – remote or hybrid.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://www.linkedin.com/in/mirko-strauss-dev" target="_blank" rel="noopener">Message me on LinkedIn</a>
+      <a class="btn" href="https://github.com/Mirko-Strauss" target="_blank" rel="noopener">github.com/Mirko-Strauss</a>
+    </div>
+  </div>
+</div></section>
+
+<footer>© 2026 Mirko Strauss · Software Engineer · Python &amp; AI</footer>
+</body>
+</html>
